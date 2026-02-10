@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
-const EMAIL = "hitanshu0523.be23@chitkara.edu.in";
+const EMAIL = "arjun0048.be23@chitkara.edu.in";
 
 app.get("/health", (req, res) => {
   res.status(200).json({
